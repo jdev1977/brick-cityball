@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Brick CityBall</title>
+  <desc id="desc">Banner: the words Brick CityBall and the line "A small, deterministic wall-ball game engine with plugin hooks", beside a red brick wall with a teal ball arcing toward it.</desc>
+  <defs>
+    <pattern id="bricks" width="64" height="32" patternUnits="userSpaceOnUse">
+      <rect width="64" height="32" fill="#b5482f"/>
+      <path d="M0 15.5H64M0 31.5H64M31.5 0V15.5M0.5 16V32M63.5 16V32" stroke="#8f3522" stroke-width="2" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" fill="#f3efe6"/>
+  <rect x="800" y="40" width="320" height="220" fill="url(#bricks)"/>
+  <rect x="760" y="260" width="400" height="40" fill="#e4dccb"/>
+  <path d="M640 250 Q700 70 790 150" fill="none" stroke="#1f9e96" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <circle cx="790" cy="150" r="16" fill="#1f9e96"/>
+  <ellipse cx="640" cy="272" rx="20" ry="6" fill="#24323f" opacity="0.15"/>
+  <text x="64" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif" font-size="64" font-weight="700" fill="#24323f">Brick CityBall</text>
+  <text x="66" y="190" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif" font-size="26" fill="#4f4a40">A small, deterministic wall-ball game</text>
+  <text x="66" y="226" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif" font-size="26" fill="#4f4a40">engine with plugin hooks.</text>
+</svg>

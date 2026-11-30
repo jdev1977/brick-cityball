@@ -1,0 +1,26 @@
+name: Bug report
+description: Something in the engine does not behave as the README says.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce it
+      description: The options and actions that lead to it. A few lines of code are best; the engine is deterministic, so the same steps should always show it.
+      render: ts
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "0.1.1"
+    validations:
+      required: true

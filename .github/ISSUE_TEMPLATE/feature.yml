@@ -1,0 +1,16 @@
+name: Feature idea
+description: A hook, helper or change that would let you build more.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What you would like to build
+      description: The game or mode you have in mind, and what stops you building it with a plugin today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help
+      description: A new hook, a helper, or a change. Many ideas fit best in a plugin of your own; that is fine too.

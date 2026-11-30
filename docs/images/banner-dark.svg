@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Brick CityBall</title>
+  <desc id="desc">Banner: the words Brick CityBall and the line "A small, deterministic wall-ball game engine with plugin hooks", beside a floodlit brick wall at night with a glowing teal ball arcing toward it.</desc>
+  <defs>
+    <pattern id="bricks" width="64" height="32" patternUnits="userSpaceOnUse">
+      <rect width="64" height="32" fill="#c4583b"/>
+      <path d="M0 15.5H64M0 31.5H64M31.5 0V15.5M0.5 16V32M63.5 16V32" stroke="#7a2e1e" stroke-width="2" fill="none"/>
+    </pattern>
+    <radialGradient id="flood" cx="960" cy="130" r="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe8b8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffe8b8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="790" cy="150" r="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#46c7be" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#46c7be" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" fill="#141b24"/>
+  <rect x="800" y="40" width="320" height="220" fill="url(#bricks)"/>
+  <rect width="1200" height="300" fill="url(#flood)"/>
+  <rect x="760" y="260" width="400" height="40" fill="#2a3441"/>
+  <path d="M640 250 Q700 70 790 150" fill="none" stroke="#46c7be" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <circle cx="790" cy="150" r="40" fill="url(#glow)"/>
+  <circle cx="790" cy="150" r="16" fill="#5fe0d6"/>
+  <text x="64" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif" font-size="64" font-weight="700" fill="#f4efe6">Brick CityBall</text>
+  <text x="66" y="190" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif" font-size="26" fill="#c8c1b3">A small, deterministic wall-ball game</text>
+  <text x="66" y="226" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif" font-size="26" fill="#c8c1b3">engine with plugin hooks.</text>
+</svg>

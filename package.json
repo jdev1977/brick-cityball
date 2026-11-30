@@ -1,0 +1,42 @@
+{
+  "name": "brick-cityball",
+  "version": "0.1.2",
+  "description": "A small, deterministic wall-ball game engine with plugin hooks, for building your own game.",
+  "keywords": [
+    "brick-cityball",
+    "wall-ball",
+    "game-engine",
+    "plugins",
+    "deterministic",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "Jason Carter",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "!src/**/*.test.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.0",
+    "vitest": "^5.0.0"
+  },
+  "releaseMarker": "brick-cityball-0.1.0-699635c5"
+}
