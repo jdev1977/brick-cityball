@@ -60,8 +60,8 @@ the default court, first to 11, seed 1.
 `court` is a partial object: any field you leave out keeps its default.
 
 The court size changes where the lines are and how far players may run. It
-does not move the players' starting spots, which are fixed; on a very small
-court they can start outside the lines. That is intended.
+does not move the players' starting spots, which are fixed and are not scaled
+to the court, so on a very small court players start outside the lines.
 
 ### Scoring
 

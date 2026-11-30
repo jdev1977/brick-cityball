@@ -21,8 +21,7 @@ engine. If you are not sure, open an issue first and ask.
 - **No dependencies.** The package has none, and stays that way.
 - **Every state is a new object.** Never change a state in place.
 - **Tests first.** Every change comes with a test that failed before it.
-- **Honest wording.** Describe what the engine does; never call it standard,
-  official or realistic.
+- **Honest wording.** Describe what the engine does, and claim no more.
 
 ## Set up
 

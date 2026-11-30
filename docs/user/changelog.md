@@ -8,8 +8,8 @@ All notable changes to Brick CityBall are listed here, newest first, in the
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format, and versions
 follow [semantic versioning](https://semver.org/). The repository has no
 release tags yet, so the versions below are worked out from the version
-number in `package.json` and the git history: 0.1.0 is the first published
-release, and 0.1.1 is the version now set in the source.
+number in `package.json` and the git history: 0.1.0 was the first published
+release, and 0.1.2 is the version now set in the source.
 
 ## Contents
 
@@ -19,7 +19,7 @@ release, and 0.1.1 is the version now set in the source.
 
 ## 0.1.2 — 2026-11-30
 
-The current release. Earlier versions are no longer on npm; install 0.1.2.
+The current release; install 0.1.2.
 
 ### Added
 
@@ -32,7 +32,7 @@ The current release. Earlier versions are no longer on npm; install 0.1.2.
 
 ## 0.1.1
 
-Published on 2026-11-30, and since withdrawn from npm in favour of 0.1.2.
+Published on 2026-11-30 and replaced by 0.1.2.
 
 ### Changed
 

@@ -8,8 +8,7 @@ fits, the ground rules (deterministic, no dependencies, new state objects,
 tests first, honest wording), how to set up and how to open a pull request.
 This page only adds what it leaves out: how to name branches, how to write
 commit messages, what a reviewer checks, how to run the tests in detail and
-how to report a bug. The conventions are the ones the project's own history
-already follows.
+how to report a bug.
 
 ## Contents
 
@@ -26,7 +25,7 @@ Short, lower-case, words joined by hyphens, saying what the branch does:
 
 ```text
 review-fixes
-notice-wording
+docs-fix
 community-files
 fix-deep-ball-bounce
 lefty-home-on-small-courts
@@ -91,8 +90,7 @@ A reviewer checks, in this order:
    does, plainly, without claiming more than it does.
 5. **Checks.** `npm test`, `npx tsc --noEmit` and `npm run build` pass.
 
-Every change so far has reached `main` through a pull request; keep it that way,
-even for small fixes.
+Send every change to `main` through a pull request, even small fixes.
 
 ## Reporting a bug
 
