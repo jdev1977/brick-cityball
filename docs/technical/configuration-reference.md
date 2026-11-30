@@ -61,8 +61,7 @@ the default court, first to 11, seed 1.
 
 The court size changes where the lines are and how far players may run. It
 does not move the players' starting spots, which are fixed; on a very small
-court they can start outside the lines. That is intended: the first move or
-serve brings them back into play.
+court they can start outside the lines. That is intended.
 
 ### Scoring
 
